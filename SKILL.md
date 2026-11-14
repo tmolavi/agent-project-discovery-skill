@@ -596,6 +596,22 @@ REMAINING:
 - Known limitations, follow-up items, or out-of-scope observations
 ```
 
+### 8. Doubt-Driven Cross-Examination & Anti-Rationalization Gates
+
+Before concluding discovery or beginning non-trivial modifications:
+
+1. **Adversarial Cross-Examination**:
+   - Explicitly identify core assumptions about database concurrency, authentication, networking, and schema guarantees.
+   - Adopt a posture biased to *disprove* rather than validate assumptions while changes are cheap to revise.
+
+2. **Explicit Constraint Declaration**:
+   - Identify non-negotiable architectural boundaries and declare explicit non-goals.
+   - Verify license compliance and prevent unauthorized third-party dependencies.
+
+3. **Anti-Rationalization Protocol**:
+   - Never rationalize test failures or unexpected behavior as "harmless" or "pre-existing".
+   - Demand reproducible physical evidence (passing local tests, mock verifications, and exit codes).
+
 ---
 
 ## Agent Integration Quick Reference
