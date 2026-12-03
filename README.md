@@ -351,3 +351,10 @@ Part of the **Molavi AI Engineering Ecosystem**:
 Developed by **Taghi Molavi** — [molavi.pro](https://molavi.pro)  
 Distributed under the [MIT License](LICENSE). Open-source and free for personal, commercial, and enterprise use.
 
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 3: Agent Engineering & Skills`
+- **Role**: Portable `SKILL.md` discovery workflow compatible with `molavi-agentic-os`, `lean-agent-skills`, and `mcp-agent-skills-hub`.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
