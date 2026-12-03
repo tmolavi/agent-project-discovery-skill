@@ -199,3 +199,11 @@ curl -sSL https://raw.githubusercontent.com/tmolavi/agent-project-discovery-skil
 
 ## 📄 Lisans
 Bu proje açık kaynaklı [MIT](LICENSE) lisansı ile sunulmaktadır. Bireysel ve kurumsal kullanım için tamamen ücretsizdir.
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Mimari ve Ekosistem Entegrasyonu
+
+- **Ecosystem Layer**: `Layer 3: Agent Engineering & Skills`
+- **Role**: `molavi-agentic-os`, `lean-agent-skills` ve `mcp-agent-skills-hub` ile uyumlu taşınabilir `SKILL.md` proje keşif becerisi.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
