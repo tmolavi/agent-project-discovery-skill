@@ -207,3 +207,13 @@ Bu proje açık kaynaklı [MIT](LICENSE) lisansı ile sunulmaktadır. Bireysel v
 - **Role**: `molavi-agentic-os`, `lean-agent-skills` ve `mcp-agent-skills-hub` ile uyumlu taşınabilir `SKILL.md` proje keşif becerisi.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## Yapay Zeka Modelleri, API'ler ve Entegrasyonlar
+
+Bu depo [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) belgesindeki sağlayıcıdan bağımsız standardı izler. OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, OpenRouter veya yerel Ollama sağlayıcılarını ortam değişkenleriyle yapılandırabilirsiniz; deterministik özellikler ücretli API anahtarı olmadan çalışır.
+
+## İlgili Araştırmalar ve Makaleler (Molavi.pro)
+
+- **[Kodlama Ajanları Düzenlemeden Önce Projeyi Neden Keşfetmeli?](https://molavi.pro/tr/notes/agent-project-discovery-before-editing)**

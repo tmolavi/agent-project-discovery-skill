@@ -213,3 +213,13 @@ curl -sSL https://raw.githubusercontent.com/tmolavi/agent-project-discovery-skil
 - **Role**: مهارة `SKILL.md` محمولة لاكتشاف المشاريع، متوافقة مع `molavi-agentic-os` و`lean-agent-skills` و`mcp-agent-skills-hub`.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## نماذج الذكاء الاصطناعي وواجهات API والتكاملات
+
+يتبع هذا المستودع البنية المستقلة عن المزود المحددة في [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md). يمكنك تهيئة OpenAI أو Google Gemini أو Anthropic Claude أو DeepSeek أو Qwen أو Groq أو OpenRouter أو Ollama المحلي عبر متغيرات البيئة، بينما تعمل المزايا الحتمية دون أي مفاتيح مدفوعة.
+
+## أبحاث ومقالات ذات صلة على Molavi.pro
+
+- **[لماذا يحتاج وكيل البرمجة إلى اكتشاف المشروع قبل التعديل؟](https://molavi.pro/ar/notes/agent-project-discovery-before-editing)**

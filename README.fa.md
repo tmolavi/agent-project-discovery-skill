@@ -222,3 +222,13 @@ curl -sSL https://raw.githubusercontent.com/tmolavi/agent-project-discovery-skil
 - **Role**: مهارت قابل‌حمل `SKILL.md` برای کشف و تحلیل پروژه، سازگار با `molavi-agentic-os`، `lean-agent-skills` و `mcp-agent-skills-hub`.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## مدل‌های هوش مصنوعی، APIها و یکپارچه‌سازی‌ها
+
+این مخزن از معماری مستقل از ارائه‌دهنده در سند [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) پیروی می‌کند. می‌توانید ارائه‌دهندگان OpenAI، Google Gemini، Anthropic Claude، DeepSeek، Qwen، Groq، OpenRouter یا Ollama محلی را از طریق متغیرهای محیطی تنظیم کنید و قابلیت‌های قطعی بدون کلید پولی اجرا می‌شوند.
+
+## پژوهش‌ها و مقالات مرتبط در Molavi.pro
+
+- **[چرا عامل‌های کدنویس باید پیش از ویرایش پروژه را بشناسند](https://molavi.pro/fa/notes/agent-project-discovery-before-editing)**

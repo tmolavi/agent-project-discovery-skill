@@ -358,3 +358,13 @@ Distributed under the [MIT License](LICENSE). Open-source and free for personal,
 - **Role**: Portable `SKILL.md` discovery workflow compatible with `molavi-agentic-os`, `lean-agent-skills`, and `mcp-agent-skills-hub`.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## AI Models, APIs & Integrations
+
+This repository follows the provider-agnostic architecture defined in [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md). You can configure OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, Cerebras, Mistral, OpenRouter, or local Ollama via environment variables without modifying core logic, and deterministic features run with zero paid API keys.
+
+## Related Research & Articles
+
+- **[Why Coding Agents Need Project Discovery Before They Edit](https://molavi.pro/notes/agent-project-discovery-before-editing)**

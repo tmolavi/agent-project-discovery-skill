@@ -207,3 +207,13 @@ Bu layihə açıq mənbəli [MIT](LICENSE) lisenziyası ilə yayımlanır. Şəx
 - **Role**: `molavi-agentic-os`, `lean-agent-skills` və `mcp-agent-skills-hub` ilə uyğun daşınabilən `SKILL.md` layihə kəşf bacarığı.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## Süni İntellekt Modelləri, API-lər və İnteqrasiyalar
+
+Bu repozitoriya [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) sənədindəki provayderdən asılı olmayan standartı izləyir. OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, OpenRouter və ya lokal Ollama mühit dəyişənləri ilə tənzimlənə bilər; deterministik funksiyalar ödənişli API açarı olmadan işləyir.
+
+## Əlaqəli Tədqiqatlar və Məqalələr (Molavi.pro)
+
+- **[Kod agenti üçün layihə kəşfi](https://molavi.pro/az/notes/agent-project-discovery-before-editing)**
